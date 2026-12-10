@@ -1,0 +1,26 @@
+fuente,chequeo,valor
+pacman_states,invalidas SIN normalizar mapa_id (tu celda 3),2886
+pacman_states,invalidas normalizando mapa_id,2886
+pacman_states,mapa_id inválido tras normalizar,0
+pacman_states,coord nula/no numérica,1658
+pacman_states,coord fuera de rango,1228
+pacman_states,coord en pared,0
+pacman_states,movimientos_validos: comparables,135348
+pacman_states,movimientos_validos: difieren del mapa,1607
+pacman_states,estados con 4 fantasmas y Pac-Man válidos (comparables),124373
+pacman_states,dist_min_registrada: difiere del BFS recalculado,3072
+pacman_states,fantasmas_cercanos: difiere del recalculado,0
+pacman_states,pierde_vida nula,0
+pacman_states,"pierde_vida fuera de {0,1}",0
+pacman_states,acuerdo etiqueta vs recalculada desde eventos,1.0
+pacman_states,claves duplicadas tras dedupe exacto,0
+pacman_states,claves con etiquetas distintas,0
+cruce,partidas en pacman_states con >1 mapa_id,0
+cruce,partidas de games sin estados,0
+cruce,mapa de games no coincide con pacman_states,0
+cruce,partidas en pacman_states ausentes en games,0
+cruce,partidas de meta ausentes en games,0
+reconstrucción,vidas: comparables / difieren,138234 / 1658
+reconstrucción,puntuacion: comparables / difieren,138234 / 1244
+reconstrucción,comida_restante: comparables / difieren,138234 / 1658
+reconstrucción,pildoras_restantes: comparables / difieren,134779 / 0
