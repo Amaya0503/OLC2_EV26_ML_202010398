@@ -1,0 +1,11 @@
+variable,categorias,tasa_min,tasa_max,rango
+estado_fantasma_Clyde,2,0.0712,0.3691,0.2979
+estado_fantasma_Blinky,2,0.0712,0.3691,0.2979
+estado_fantasma_Inky,2,0.0712,0.3691,0.2979
+estado_fantasma_Pinky,2,0.0712,0.3691,0.2979
+direccion_fantasma_Blinky,4,0.2973,0.3777,0.0804
+direccion,4,0.2932,0.3653,0.0721
+tema_visual,3,0.317,0.3364,0.0194
+resolucion,3,0.3217,0.3343,0.0126
+idioma,3,0.3246,0.3314,0.0068
+control,2,0.3271,0.3278,0.0007

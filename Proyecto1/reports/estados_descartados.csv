@@ -1,0 +1,4 @@
+split,total,conservados,descartados_entrenamiento,pct_descartado
+test,21139,20720,419,1.98
+train,95573,93562,2011,2.1
+val,21522,21066,456,2.12

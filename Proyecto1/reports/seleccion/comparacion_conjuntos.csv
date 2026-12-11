@@ -1,0 +1,6 @@
+,n_vars,roc_auc,pr_auc,f1@0.5
+A_todas,45.0,0.8941,0.7887,0.7237
+B_sin_distancias_fantasma,30.0,0.8584,0.7167,0.6854
+C_con_Manhattan,35.0,0.8834,0.7677,0.7153
+D_con_BFS,39.0,0.8941,0.7894,0.7233
+E_seleccionadas,30.0,0.8953,0.7902,0.7261

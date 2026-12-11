@@ -1,0 +1,6 @@
+fuente,filas_crudas,duplicados_exactos,filas_tras_dedupe
+games,1575,45,1530
+pacman_states,142381,4147,138234
+ghost_states,569524,16588,552936
+game_events,40393,1176,39217
+game_metadata,1575,45,1530
