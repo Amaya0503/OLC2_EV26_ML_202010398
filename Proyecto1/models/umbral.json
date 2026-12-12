@@ -1,0 +1,1 @@
+{"modelo": "random_forest", "umbral": 0.5393, "criterio": "max F1 en val", "semilla": 42}

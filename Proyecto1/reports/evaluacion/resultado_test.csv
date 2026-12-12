@@ -1,0 +1,4 @@
+conjunto,umbral,accuracy,precision,recall,f1,roc_auc
+test_completo,0.5393,0.8194,0.688,0.7849,0.7332,0.8994
+test_solo_validas,0.5393,0.8216,0.6877,0.7962,0.738,0.9025
+base_mayoritaria_test,0.5,0.6838,0.0,0.0,0.0,0.5

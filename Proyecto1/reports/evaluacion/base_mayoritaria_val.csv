@@ -1,0 +1,2 @@
+modelo,umbral,accuracy,precision,recall,f1,roc_auc
+base_mayoritaria,0.5,0.6906885977139671,0.0,0.0,0.0,0.5
